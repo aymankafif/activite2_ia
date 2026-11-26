@@ -1,0 +1,23 @@
+# Datasets
+data/
+
+# Trained PyTorch models
+*.pth
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local course reference
+/Modeles_generatifs_pytorch_avec_explications.ipynb
+
+# Generated images
+/images_generees/
